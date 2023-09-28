@@ -1,1 +1,1 @@
-Welcome to the graph-algorithm-game wiki!
+# George's Web-based Graph Algorithm Game 

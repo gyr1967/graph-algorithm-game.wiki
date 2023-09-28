@@ -1,4 +1,4 @@
-## Looking at previous projects to take inspiration
+### Looking at previous projects
 * Both the projects looked at are fantastic and of undeniable quality. If either of the authors are reading this, you've left a tough act to follow!
 ### Callum Ormond algmatch
 #### Client

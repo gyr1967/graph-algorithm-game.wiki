@@ -1,10 +1,10 @@
 # Wiki
-# Supervisor Meetings
+* Supervisor Meetings
     * [Meeting 1][meeting1]
     * [Meeting 2][meeting2]
 [meeting1]: https://github.com/gyr1967/graph-algorithm-game/wiki/First-Meeting
 [meeting2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-2
-# Pre-coding planning
+* Pre-coding planning
     * [MoSCoW Requirements][moscow]
     * [Existing Products][existing-products]
     * [Previous projects critique][previous-projects-critique]

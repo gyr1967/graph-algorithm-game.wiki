@@ -1,4 +1,3 @@
-# Wiki
 * Supervisor Meetings
     * [Meeting 1][meeting1]
     * [Meeting 2][meeting2]

@@ -1,5 +1,5 @@
-### Plan
-* This is an initial plan of what I think the project lifespan will look like. It is not exhaustive or final, but is a representation of my thought process as I start off.
+# Plan
+* _This is an initial plan of what I think the project lifespan will look like. It is not exhaustive or final, but is a representation of my thought process as I start off._
 ### General
 * Theory section w/ brief explanation of algorithm/concept and example(s)
 * Practice mode where users can practice on generated graphs

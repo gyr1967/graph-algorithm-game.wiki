@@ -12,4 +12,4 @@
 
 [moscow]: https://github.com/gyr1967/graph-algorithm-game/wiki/MoSCoW
 [existing-products]: https://github.com/gyr1967/graph-algorithm-game/wiki/Existing-Products
-[previous-projects-critique]: 
+[previous-projects-critique]: https://github.com/gyr1967/graph-algorithm-game/wiki/Previous-Projects-Critique

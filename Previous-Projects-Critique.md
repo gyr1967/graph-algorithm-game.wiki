@@ -38,5 +38,9 @@
 
 #### Dislikes
 * Only 1 or 2 examples to play about with
+
+#### Code
 * Uses the elm functional programming language - I'm not built for that kind of brain-power
+
+
 

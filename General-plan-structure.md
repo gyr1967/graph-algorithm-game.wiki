@@ -1,3 +1,5 @@
+### Plan
+* This is an initial plan of what I think the project lifespan will look like. It is not exhaustive or final, but is a representation of my thought process as I start off.
 ### General
 * Theory section w/ brief explanation of algorithm/concept and example(s)
 * Practice mode where users can practice on generated graphs
@@ -5,7 +7,7 @@
 
 * Graph traversal section
 * Path finding section
-* Maximum cardinality matching section
+* Maximum cardinality matching section?
 
 * Landing page with explanations about the site and graph theory
 * Dashboard for choosing the section (could be the same as the landing page)

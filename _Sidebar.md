@@ -5,7 +5,7 @@
 [meeting1]: https://github.com/gyr1967/graph-algorithm-game/wiki/First-Meeting
 [meeting2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-2
 
-* # Pre-coding planning
+* # Pre-coding planning and analysis
     * [MoSCoW Requirements][moscow]
     * [Existing Products][existing-products]
     * [Previous projects critique][previous-projects-critique]

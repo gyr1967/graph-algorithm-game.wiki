@@ -11,9 +11,11 @@
     * [Previous projects critique][previous-projects-critique]
     * [Goals][goals]
     * [Plan][plan]
+    * [Pedagogy][pedagogy]
 
 [moscow]: https://github.com/gyr1967/graph-algorithm-game/wiki/MoSCoW
 [existing-products]: https://github.com/gyr1967/graph-algorithm-game/wiki/Existing-Products
 [previous-projects-critique]: https://github.com/gyr1967/graph-algorithm-game/wiki/Previous-Projects-Critique
 [goals]: https://github.com/gyr1967/graph-algorithm-game/wiki/goals
 [plan]: https://github.com/gyr1967/graph-algorithm-game/wiki/General-plan-structure
+[pedagogy]: https://github.com/gyr1967/graph-algorithm-game/wiki/Pedagogy

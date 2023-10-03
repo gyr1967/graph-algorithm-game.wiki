@@ -3,6 +3,7 @@
 These are mostly focused on teacher-student learning, however I believe the principles will transition over to a teacher-less online tool such as this one.
 
 * "Let the students do (most of) the work"[1]
+    * The difference I hope to create with my product is the emphasis on interactivity and the user doing most of the work, as opposed to only walking through the algorithm with explanations to help them understand. This also draws somewhat from personal experience, as I learn much more effectively if I muddle through to find the answer instead of working back from the presented solution.
 
 * "Interactivity is the heart and soul of effective asynchronous learning."[1]
 

@@ -1,4 +1,4 @@
-### MoSCoW Requirements
+### MoSCoW Requirements - to be updated once flatmate study completed
 
 #### Must Have
 * Visualisation of graphs

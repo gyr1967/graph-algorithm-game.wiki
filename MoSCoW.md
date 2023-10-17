@@ -1,30 +1,23 @@
 ### MoSCoW Requirements - to be updated once flatmate study completed
 
 #### Must Have
-* Visualisation of graphs
-* Perform algorithms on the graph
-* Landing page with information about the project
-* At least 2 algorithms
-* Basic information on the graph data structure and algorithms
-* Users can attempt to solve the algorithm themselves
-* Deployed to a server
+* A visualised tutorial for the BFS, DFS and Dijkstra's graph algorithms
+* Users can attempt to solve the chosen algorithm with guidance from the computer
+* Users can carry out algorithm-specific actions themselves - eg in BFS, managing the queue and visiting vertices
+* Well-formed graphs that would be seen in examples elsewhere
 
 #### Should Have
-* More than 2 algorithms
-* Visualisation of randomly generated graphs
-* Pseudocode for the algorithms, with the current step highlighted
-* Users can step through the algorithms
+* Randomly generated graphs
+* Pseudocode displayed for the algorithms, with the current step highlighted
+* Multiple stages - demo, guided practice, unguided practice
+* Background/general information on the algorithms
 
 #### Could Have
-* Users can create their own graphs
-* Users can save their graphs
-* Users can share their graphs
-* Feedback mechanism for users to give feedback on the visualisations
+* Tarjan's Strongly Connected Components Algorithm
 
 #### Won't Have/Would Like to Have
-* Users can create their own algorithms
-* Users can save their algorithms
-* Users can share their algorithms
+* Hopcroft-Karp Algorithm
+
 
 
 

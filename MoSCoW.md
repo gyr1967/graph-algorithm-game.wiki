@@ -7,7 +7,6 @@
 * Well-formed graphs that would be seen in examples elsewhere
 
 #### Should Have
-* Randomly generated graphs
 * Pseudocode displayed for the algorithms, with the current step highlighted
 * Multiple stages - demo, guided practice, unguided practice
 * Background/general information on the algorithms
@@ -17,8 +16,4 @@
 
 #### Won't Have/Would Like to Have
 * Hopcroft-Karp Algorithm
-
-
-
-
-
+* Randomly generated graphs

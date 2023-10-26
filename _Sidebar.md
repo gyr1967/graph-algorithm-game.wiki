@@ -2,10 +2,12 @@
     * [Meeting 1][meeting1]
     * [Meeting 2][meeting2]
     * [Meeting 3][meeting3]
+    * [Meeting 4][meeting4]
 
 [meeting1]: https://github.com/gyr1967/graph-algorithm-game/wiki/First-Meeting
 [meeting2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-2
 [meeting3]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-3
+[meeting4]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-4
 
 * # Pre-coding planning and analysis
     * [MoSCoW Requirements][moscow]

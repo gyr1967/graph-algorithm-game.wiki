@@ -7,6 +7,7 @@
     * [Meeting 6][meeting6]
     * [Meeting 7][meeting7]
     * [Meeting 8][meeting8]
+
 [meeting1]: https://github.com/gyr1967/graph-algorithm-game/wiki/First-Meeting
 [meeting2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-2
 [meeting3]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-3

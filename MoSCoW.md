@@ -10,6 +10,7 @@
 * Pseudocode displayed for the algorithms, with the current step highlighted
 * Multiple stages - demo, guided practice, unguided practice
 * Background/general information on the algorithms
+* Intuitive user interface
 
 #### Could Have
 * Tarjan's Strongly Connected Components Algorithm

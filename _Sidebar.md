@@ -34,4 +34,5 @@
 
 * # Misc
     * [December Status Report][status-report]
+
 [status-report]: https://github.com/gyr1967/graph-algorithm-game/wiki/Status-Report

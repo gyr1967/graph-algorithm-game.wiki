@@ -30,3 +30,7 @@
 [goals]: https://github.com/gyr1967/graph-algorithm-game/wiki/goals
 [plan]: https://github.com/gyr1967/graph-algorithm-game/wiki/General-plan-structure
 [pedagogy]: https://github.com/gyr1967/graph-algorithm-game/wiki/Pedagogy
+
+
+* # Misc
+[status-report]: https://github.com/gyr1967/graph-algorithm-game/wiki/Status-Report

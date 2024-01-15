@@ -7,6 +7,7 @@
     * [Meeting 6][meeting6]
     * [Meeting 7][meeting7]
     * [Meeting 8][meeting8]
+    * [Meeting 9][meeting9]
 
 [meeting1]: https://github.com/gyr1967/graph-algorithm-game/wiki/First-Meeting
 [meeting2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-2
@@ -16,6 +17,7 @@
 [meeting6]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-6
 [meeting7]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-7
 [meeting8]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-8
+[meeting9]: https://github.com/gyr1967/graph-algorithm-game/wiki/Meeting-9-(Semester-2-start)
 * # Pre-coding planning and analysis
     * [MoSCoW Requirements][moscow]
     * [Existing Products][existing-products]

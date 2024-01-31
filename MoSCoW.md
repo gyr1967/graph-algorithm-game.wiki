@@ -1,4 +1,4 @@
-### MoSCoW Requirements - to be updated once flatmate study completed
+### MoSCoW Requirements 
 
 #### Must Have
 * A visualised tutorial for the BFS, DFS and Dijkstra's graph algorithms

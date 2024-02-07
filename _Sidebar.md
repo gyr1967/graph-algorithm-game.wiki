@@ -44,6 +44,11 @@
 
 [gennotes]: https://github.com/gyr1967/graph-algorithm-game/wiki/General-Notes
 
+* # Evaluation
+    * [Supervised Evaluation 1][supereval1]
+
+[supereval1]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-1
+
 
 * # Misc
     * [December Status Report][status-report]

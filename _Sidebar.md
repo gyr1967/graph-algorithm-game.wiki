@@ -39,6 +39,11 @@
 [plan]: https://github.com/gyr1967/graph-algorithm-game/wiki/General-plan-structure
 [pedagogy]: https://github.com/gyr1967/graph-algorithm-game/wiki/Pedagogy
 
+* # Dissertation
+    * [General Notes][gennotes]
+
+[gennotes]: https://github.com/gyr1967/graph-algorithm-game/wiki/General-Notes
+
 
 * # Misc
     * [December Status Report][status-report]

@@ -47,9 +47,11 @@
 * # Evaluation
     * [Supervised Evaluation 1][supereval1]
     * [Supervised Evaluation 2][supereval2]
+    * [Supervised Evaluation 3][supereval3]
 
 [supereval1]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-1
 [supereval2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-2
+[supereval3]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-3
 
 * # Misc
     * [December Status Report][status-report]

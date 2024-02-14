@@ -52,6 +52,7 @@
 [supereval1]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-1
 [supereval2]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-2
 [supereval3]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-3
+[supereval4]: https://github.com/gyr1967/graph-algorithm-game/wiki/Supervised-Evaluation-4
 
 * # Misc
     * [December Status Report][status-report]

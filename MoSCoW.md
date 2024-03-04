@@ -5,9 +5,9 @@
 * Users can attempt to solve the chosen algorithm with guidance from the computer
 * Users can carry out algorithm-specific actions themselves - eg in BFS, managing the queue and visiting vertices
 * Well-formed graphs that would be seen in examples elsewhere
+* Pseudocode displayed for the algorithms, with the current step highlighted
 
 #### Should Have
-* Pseudocode displayed for the algorithms, with the current step highlighted
 * Multiple stages - demo, guided practice, unguided practice
 * Background/general information on the algorithms
 * Intuitive user interface
